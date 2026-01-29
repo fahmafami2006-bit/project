@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grade Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <div class="card">
+        <label>Student Name</label>
+        <input type="text" id="studentName" placeholder="Enter Name">
+
+        <label>Class/Grade</label>
+        <input type="text" id="studentClass" placeholder="Class/Grade">
+
+        <h3>Marks Obtained</h3>
+
+        <div class="subject-row">
+            <label>Maths</label>
+            <input type="number" id="maths" placeholder="0">
+        </div>
+
+        <div class="subject-row">
+            <label>Science</label>
+            <input type="number" id="science" placeholder="0">
+        </div>
+
+        <div class="subject-row">
+            <label>History</label>
+            <input type="number" id="history" placeholder="0">
+        </div>
+
+        <button onclick="calculatePerformance()">Calculate Performance</button>
+    </div>
+
+    <div class="card">
+        <h3>Performance Summary</h3>
+
+        <div class="result-group">
+            <div class="split-bar">
+                <div class="total-left">Total Marks</div>
+                <div class="total-right" id="totalDisplay">0 / 300</div>
+            </div>
+        </div>
+
+        <div class="result-group">
+            <div class="result-label">Percentage</div>
+            <div class="split-bar">
+                <div class="grade-left" id="percentageDisplay">0%</div>
+                <div class="grade-right" id="gradeDisplay">Grade: -</div>
+            </div>
+        </div>
+
+        <div class="result-group">
+            <div class="split-bar">
+                <div class="stats-left" id="highestDisplay">
+                    <span>Highest Scoring Subject</span>
+                    <strong id="highSub">-</strong>
+                </div>
+                <div class="stats-right" id="lowestDisplay">
+                    -
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
